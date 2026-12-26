@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_scoring"
+        android:icon="@drawable/full_scorecard"
+        android:title="@string/nav_scoring" />
+    <item
+        android:id="@+id/nav_matches"
+        android:icon="@drawable/batsman"
+        android:title="@string/nav_matches" />
+</menu>

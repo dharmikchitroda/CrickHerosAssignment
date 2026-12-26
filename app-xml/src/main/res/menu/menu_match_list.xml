@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_load_matches"
+        android:title="@string/menu_load_matches" />
+    <item
+        android:id="@+id/action_preview_empty"
+        android:title="@string/menu_preview_empty" />
+    <item
+        android:id="@+id/action_preview_error"
+        android:title="@string/menu_preview_error" />
+</menu>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- CricHeroes Scoring Colors -->
+    <color name="cric_teal">#FF009688</color>
+    <color name="cric_teal_ripple">#33009688</color>
+    <color name="cric_orange">#FFF59E0B</color>
+    <color name="cric_slate_dark">#FF2B3742</color>
+    <color name="cric_border_gray">#FFE5E7EB</color>
+    <color name="cric_text_dark">#FF1F2937</color>
+    <color name="cric_keypad_text">#FF4B5563</color>
+    <color name="cric_keypad_subtitle">#FF6B7280</color>
+    <color name="cric_red">#FFE53935</color>
+    <color name="cric_ball_extra">#FFA0ABB5</color>
+    <color name="cric_ball_six">#FF9AC92B</color>
+    <color name="cric_quick_bar_bg">#FF8E959E</color>
+    <color name="cric_hero_scrim">#B3000000</color>
+
+    <!-- Matches Colors -->
+    <color name="cric_green">#FF22A06B</color>
+    <color name="cric_surface_bg">#FFF4F6F8</color>
+    <color name="cric_table_header_bg">#FFE8ECF1</color>
+</resources>

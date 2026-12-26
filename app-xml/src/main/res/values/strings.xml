@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">CrickHero_smp</string>
+    <string name="nav_scoring">Scoring</string>
+    <string name="nav_matches">Matches</string>
+
+    <!-- Scoring Screen -->
+    <string name="cd_back">Back</string>
+    <string name="cd_camera">Camera</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_share">Share</string>
+    <string name="cd_bowler">Bowler</string>
+    <string name="cd_open_quick_options">Open Quick Options</string>
+
+    <!-- Sample Match Data -->
+    <string name="sample_team_name">CH Team 1</string>
+    <string name="sample_total_score">27/0</string>
+    <string name="sample_total_overs">(1.5/12)</string>
+    <string name="sample_run_rate_info">"CRR: 14.73   PROJECTED SCORE: 177 (at 14.73 RPO)"</string>
+    <string name="sample_batter_1_name">Deep India</string>
+    <string name="sample_batter_1_score">19(8)</string>
+    <string name="sample_batter_2_name">Deep Tekchandani</string>
+    <string name="sample_batter_2_score">3(4)</string>
+    <string name="sample_bowler_name">Abhilash</string>
+    <string name="sample_bowler_figures">0.5-0-12-0</string>
+
+    <!-- Keypad -->
+    <string name="key_0">0</string>
+    <string name="key_1">1</string>
+    <string name="key_2">2</string>
+    <string name="key_3">3</string>
+    <string name="key_4">4</string>
+    <string name="key_four">FOUR</string>
+    <string name="key_6">6</string>
+    <string name="key_six">SIX</string>
+    <string name="key_undo">UNDO</string>
+    <string name="key_5_7">5, 7</string>
+    <string name="key_out">OUT</string>
+    <string name="key_wd">WD</string>
+    <string name="key_nb">NB</string>
+    <string name="key_bye">BYE</string>
+    <string name="key_lb">LB</string>
+
+    <!-- Quick Options Bottom Sheet -->
+    <string name="quick_options">Quick options</string>
+    <string name="select_a_shortcut">Select a Shortcut</string>
+    <string name="more_shortcuts">MORE SHORTCUTS</string>
+    <string name="show_less">SHOW LESS</string>
+
+    <string-array name="primary_shortcuts">
+        <item>Edit Scorecard</item>
+        <item>Match Settings</item>
+        <item>Change Scorer</item>
+        <item>Change Squad</item>
+        <item>Full Scorecard</item>
+        <item>Match Overs</item>
+        <item>Swap Batters</item>
+        <item>Bonus Runs</item>
+    </string-array>
+
+    <string-array name="extra_shortcuts">
+        <item>Dropped Catch</item>
+        <item>Runs Saved/\nMissed</item>
+        <item>Change Keeper</item>
+        <item>Match Breaks</item>
+        <item>Power Play</item>
+        <item>Revise Target</item>
+        <item>Change Bowler</item>
+        <item>Retired Hurt\n(Batter)</item>
+    </string-array>
+
+    <!-- Matches Screen -->
+    <string name="matches_title">Matches</string>
+    <string name="cd_more_options">More options</string>
+    <string name="menu_load_matches">Load Matches</string>
+    <string name="menu_preview_empty">Preview Empty State</string>
+    <string name="menu_preview_error">Preview Error State</string>
+    <string name="loading_matches">Loading matches…</string>
+    <string name="no_matches_found">No matches found</string>
+    <string name="cd_no_matches">No matches</string>
+    <string name="something_went_wrong">Something went wrong</string>
+    <string name="retry">Retry</string>
+    <string name="match_teams_vs">%1$s vs %2$s</string>
+    <string name="match_score_in_overs">%1$s in %2$s overs</string>
+
+    <!-- Match Detail Screen -->
+    <string name="match_detail_title">Match Detail</string>
+    <string name="loading_match_detail">Loading match details…</string>
+    <string name="details_unavailable">Details unavailable</string>
+    <string name="innings_title">%1$s Innings</string>
+    <string name="bowling_title">%1$s Bowling</string>
+    <string name="col_batsman">Batsman</string>
+    <string name="col_runs">Runs</string>
+    <string name="col_balls">Balls</string>
+    <string name="col_strike_rate">Strike Rate</string>
+    <string name="col_bowler">Bowler</string>
+    <string name="col_overs">Overs</string>
+    <string name="col_wickets">Wickets</string>
+    <string name="col_economy">Economy</string>
+</resources>

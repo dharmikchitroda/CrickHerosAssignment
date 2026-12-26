@@ -1,0 +1,54 @@
+{
+    "id": 1,
+    "teamA": "Warriors",
+    "teamB": "Titans",
+    "result": "Warriors won by 15 runs",
+    "totalScore": "145/7",
+    "overs": "20.0",
+    "batting": [
+        {
+            "name": "Rohit",
+            "runs": 54,
+            "balls": 32,
+            "fours": 3,
+            "sixes": 2
+        },
+        {
+            "name": "Ankit",
+            "runs": 23,
+            "balls": 18,
+            "fours": 2,
+            "sixes": 1
+        },
+        {
+            "name": "Vijay",
+            "runs": 0,
+            "balls": 5,
+            "fours": 0,
+            "sixes": 0
+        }
+    ],
+    "bowling": [
+        {
+            "name": "Arjun",
+            "overs": 4,
+            "maidens": 0,
+            "runs": 28,
+            "wickets": 2
+        },
+        {
+            "name": "Kamal",
+            "overs": 4,
+            "maidens": 0,
+            "runs": 45,
+            "wickets": 1
+        },
+        {
+            "name": "Ravi",
+            "overs": 4,
+            "maidens": 0,
+            "runs": 23,
+            "wickets": 4
+        }
+    ]
+}
