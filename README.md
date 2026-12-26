@@ -20,7 +20,7 @@ Select **`app_compose`** or **`app-xml`** in Android Studio, or run:
 ./gradlew :app-xml:assembleDebug
 ```
 
-APKs: `app_compose/build/outputs/apk/debug/app_compose-debug.apk` and `app-xml/build/outputs/apk/debug/app-xml-debug.apk`.
+Prebuilt APKs: `apks/CrickHero_smp-compose-debug.apk` and `apks/CrickHero_smp-xml-debug.apk` (generated at `app_compose/build/outputs/apk/debug/` and `app-xml/build/outputs/apk/debug/`).
 
 ## Architecture & Key Notes
 
